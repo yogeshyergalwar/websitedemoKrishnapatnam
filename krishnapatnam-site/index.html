@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Krishnapatnam – Andhra &amp; Telugu Kitchen, Kukatpally</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--tint:#fbf0d6;--card:#fff;--tx:#2b1810;--mu:#6e5a4e;--pr:#d0352b;--gd:#f5c518;--dk:#3a190f;--bd:#ecd6ae;color-scheme:light dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#150e0b;--tint:#1f1410;--card:#26191382;--tx:#f7ead6;--mu:#c2a98f;--bd:#3d2a20}}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--tx);font:400 16.5px/1.65 'Plus Jakarta Sans',system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:'DM Serif Display',Georgia,serif;font-weight:400;margin:0;line-height:1.12}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--pr);outline-offset:3px}
+.w{max-width:1180px;margin:auto;padding:0 5vw}
+section{padding:84px 0}
+.tint{background:var(--tint)}
+h2{font-size:clamp(32px,4.6vw,52px)}
+.sub{color:var(--mu);max-width:36em;margin:10px 0 36px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 28px;border-radius:999px;background:var(--pr);color:#fff;font-weight:700;border:2px solid var(--pr);cursor:pointer;transition:transform .25s,box-shadow .25s,background .25s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(179,38,30,.3)}
+.btn.o{background:none;color:var(--tx);border-color:var(--bd)}
+.btn.o:hover{border-color:var(--pr);box-shadow:none}
+.top{background:var(--dk);color:#f7ead6;font-size:.85em;text-align:center;padding:7px 5vw}
+.top b{color:var(--gd)}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:40;background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid transparent;transition:border-color .3s,box-shadow .3s}
+header.s{border-color:var(--bd);box-shadow:0 6px 24px rgba(74,23,16,.08)}
+header .w{display:flex;align-items:center;justify-content:space-between;height:68px}
+header img{height:44px;border-radius:6px}
+nav{display:flex;gap:30px;font-weight:500}
+nav a{position:relative}
+nav a::after{content:"";position:absolute;left:0;bottom:-4px;height:2px;width:100%;background:var(--pr);transform:scaleX(0);transform-origin:right;transition:transform .35s}
+nav a:hover::after{transform:scaleX(1);transform-origin:left}
+
+/* hero */
+.hero{padding:56px 0 90px;overflow:hidden}
+.hero .w{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center}
+.pill{display:inline-block;padding:6px 16px;border-radius:999px;background:var(--tint);border:1px solid var(--bd);font-weight:500;font-size:.9em;margin-bottom:18px}
+.hero h1{font-size:clamp(42px,6.4vw,84px);margin-bottom:18px}
+.hero h1 em{color:var(--pr);font-style:normal;background:linear-gradient(var(--gd),var(--gd)) 0 92%/0 .16em no-repeat;animation:ul 1.2s 1s forwards}
+@keyframes ul{to{background-size:100% .16em}}
+.hero p{color:var(--mu);max-width:30em;margin:0 0 28px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.stage{position:relative;aspect-ratio:1;max-width:520px;width:100%;margin:auto}
+.ring{position:absolute;inset:3%;border:2px dashed var(--gd);border-radius:50%;animation:spin 40s linear infinite}
+.disc{position:absolute;inset:9%;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffe3a8,#f0a81c 70%);box-shadow:0 30px 60px rgba(179,38,30,.25)}
+.lyr{position:absolute;transition:transform .2s ease-out}
+.main{inset:2% 16%;animation:bob 6s ease-in-out infinite}
+.mini{width:36%;aspect-ratio:1;z-index:2;animation:bob 5s ease-in-out infinite}
+.mini.a{left:-4%;bottom:6%;animation-delay:-2s}.mini.b{right:-3%;top:4%;animation-delay:-3.5s}
+.tag{position:absolute;right:2%;bottom:2%;background:var(--card);border:1px solid var(--bd);border-radius:18px;padding:10px 16px;box-shadow:0 14px 30px rgba(74,23,16,.15);animation:bob 4.5s ease-in-out infinite;backdrop-filter:blur(8px)}
+.tag b{font:400 28px 'DM Serif Display',serif;color:var(--pr)}
+.tag small{display:block;color:var(--mu);font-size:.78em;line-height:1.3}
+@keyframes spin{to{rotate:360deg}}
+@keyframes bob{50%{translate:0 -12px}}
+.st{animation:steam 3.2s ease-in-out infinite;transform-box:fill-box}
+.st:nth-of-type(2n){animation-delay:-1.4s}
+@keyframes steam{0%{opacity:0;transform:translateY(8px)}40%{opacity:.7}100%{opacity:0;transform:translateY(-12px)}}
+@media(max-width:820px){.hero .w{grid-template-columns:1fr}.stage{max-width:380px}}
+/* glance */
+.glance{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid var(--bd);border-radius:24px;background:var(--card);overflow:hidden}
+.glance>div{padding:28px 30px;border-right:1px solid var(--bd)}
+.glance>div:last-child{border:0}
+.glance h3{font-size:22px;margin-bottom:6px}
+.glance p{margin:0;color:var(--mu)}
+@media(max-width:820px){.glance{grid-template-columns:1fr}.glance>div{border-right:0;border-bottom:1px solid var(--bd)}}
+/* menu */
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:30px}
+.tabs button{font:inherit;font-weight:500;color:var(--tx);background:var(--card);border:1px solid var(--bd);border-radius:999px;padding:9px 20px;cursor:pointer;transition:.25s}
+.tabs button:hover{border-color:var(--pr)}
+.tabs button[aria-selected=true]{background:var(--pr);border-color:var(--pr);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(235px,1fr));gap:22px}
+.dish{background:var(--card);border:1px solid var(--bd);border-radius:24px;padding:14px 14px 20px;transition:transform .35s,box-shadow .35s;animation:in .6s both;animation-delay:calc(var(--i)*60ms)}
+@keyframes in{from{opacity:0;transform:translateY(26px) scale(.96)}}
+.dish:hover{transform:translateY(-8px);box-shadow:0 22px 40px rgba(74,23,16,.14)}
+.dish .im{aspect-ratio:1;border-radius:18px;background:radial-gradient(circle at 50% 40%,#fff4d8,#ffe0a3);display:grid;place-items:center;overflow:hidden}
+.dish svg{width:88%;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.dish:hover svg{transform:rotate(14deg) scale(1.1)}
+.dish h3{font-size:21px;margin:14px 6px 4px}
+.dish p{margin:0 6px 10px;color:var(--mu);font-size:.88em;line-height:1.5}
+.dish .pr{margin:0 6px;font-weight:700;color:var(--pr)}
+/* reviews */
+.score{display:flex;gap:28px;align-items:center;flex-wrap:wrap;margin-bottom:34px}
+.score .big{font:400 84px/1 'DM Serif Display',serif;color:var(--pr)}
+.stars{position:relative;display:inline-block;font-size:28px;letter-spacing:3px;color:var(--bd);line-height:1}
+.stars i{position:absolute;left:0;top:0;width:0;overflow:hidden;white-space:nowrap;color:var(--gd);font-style:normal;transition:width 1.6s cubic-bezier(.2,.8,.2,1)}
+.stars.go i{width:94%}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chips span{border:1px solid var(--bd);background:var(--card);border-radius:999px;padding:4px 14px;font-size:.88em}.chips b{color:var(--pr)}
+.rg{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:20px;margin-bottom:34px}
+.rc{background:var(--card);border:1px solid var(--bd);border-radius:22px;padding:24px;transition:transform .3s}
+.rc:hover{transform:translateY(-5px) rotate(-.6deg)}
+.rc .av{display:inline-grid;place-items:center;width:42px;height:42px;border-radius:50%;background:var(--pr);color:#fff;font-weight:700;margin-bottom:10px}
+.rc p{margin:6px 0 0;color:var(--mu)}
+.rc .s{color:var(--gd);letter-spacing:2px}
+/* find */
+.find{display:grid;grid-template-columns:1.3fr 1fr;gap:34px;align-items:center}
+.map{position:relative;min-height:340px;border-radius:26px;overflow:hidden;border:1px solid var(--bd);background:#f6e9d2}
+.map svg{position:absolute;inset:0;width:100%;height:100%}
+.pin{position:absolute;left:50%;top:50%}
+.pin::before,.pin::after{content:"";position:absolute;left:-20px;top:-20px;width:40px;height:40px;border-radius:50%;border:2px solid var(--pr);animation:ping 2.4s ease-out infinite}
+.pin::after{animation-delay:1.2s}
+.pin b{position:absolute;left:-15px;top:-44px;width:30px;height:30px;background:var(--pr);border:3px solid #fff;border-radius:50% 50% 50% 0;rotate:-45deg;animation:drop 1.4s ease-in-out infinite alternate}
+.pin b::after{content:"";position:absolute;inset:7px;border-radius:50%;background:#fff}
+@keyframes ping{from{transform:scale(.3);opacity:1}to{transform:scale(2.6);opacity:0}}
+@keyframes drop{to{translate:0 -6px}}
+.find address{font-style:normal;color:var(--mu);margin:8px 0 22px}
+@media(max-width:820px){.find{grid-template-columns:1fr}}
+.band{background:var(--dk);color:#f7ead6;text-align:center;border-radius:32px;padding:64px 6vw;position:relative;overflow:hidden}
+.band::before{content:"";position:absolute;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(240,168,28,.35),transparent 65%);left:50%;top:-60%;translate:-50% 0;animation:bob 7s ease-in-out infinite}
+.band>*{position:relative}.band p{max-width:30em;margin:12px auto 26px;color:#e3cfb4}
+.band .btn{background:var(--gd);border-color:var(--gd);color:var(--dk)}
+footer{padding:44px 0 calc(44px + env(safe-area-inset-bottom,0px));text-align:center;color:var(--mu);font-size:.9em}
+footer img{height:56px;border-radius:6px;margin-bottom:10px}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .8s,transform .8s}.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;animation-iteration-count:1!important;transition:none!important}.rv{opacity:1;transform:none}}
+.ph{width:100%;height:100%;object-fit:cover;display:block;border:5px solid #fff;box-shadow:0 24px 50px rgba(58,25,15,.35)}
+.arch{border-radius:999px 999px 26px 26px}.rnd{border-radius:50%}
+.feat{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-bottom:34px}
+.feat figure{position:relative;margin:0;border-radius:26px;overflow:hidden;aspect-ratio:4/3;background:var(--dk)}
+.feat img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
+.feat figure:hover img{transform:scale(1.08)}
+.feat figcaption{position:absolute;inset:auto 0 0 0;padding:70px 26px 22px;background:linear-gradient(transparent,rgba(30,12,6,.92));color:#fff}
+.feat h3{font-size:28px}.feat p{margin:4px 0 8px;color:#f3dfc0;font-size:.9em}.feat b{color:var(--gd)}
+.feat span{display:inline-block;background:var(--gd);color:var(--dk);border-radius:99px;padding:2px 12px;font-size:.78em;font-weight:700;margin-bottom:8px}
+@media(max-width:820px){.feat{grid-template-columns:1fr}}
+.dish .im img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.dish:hover .im img{transform:scale(1.1)}
+section.dk{background:var(--dk);color:#f7ead6}.dk .sub{color:#d9c0a0}
+.gal{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:150px;gap:14px}
+.gal button{border:0;padding:0;border-radius:22px;overflow:hidden;position:relative;cursor:zoom-in;background:#000;grid-column:span 2;grid-row:span 2}
+.gal button:nth-child(1){grid-column:span 4}
+.gal button img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1s cubic-bezier(.2,.8,.2,1)}
+.gal button:hover img{transform:scale(1.08)}
+.gal button span{position:absolute;left:0;right:0;bottom:0;padding:34px 18px 14px;color:#fff;text-align:left;font-weight:500;background:linear-gradient(transparent,rgba(20,8,4,.88));translate:0 100%;transition:translate .4s}
+.gal button:hover span,.gal button:focus-visible span{translate:0 0}
+@media(max-width:820px){.gal{grid-template-columns:1fr 1fr;grid-auto-rows:130px}.gal button{grid-column:span 1}.gal button:nth-child(1){grid-column:span 2}}
+#lb{position:fixed;inset:0;z-index:90;background:rgba(15,6,3,.94);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;animation:fade .3s}
+#lb[hidden]{display:none}
+#lb img{max-width:88vw;max-height:76vh;border-radius:18px;animation:zoom .45s cubic-bezier(.2,.8,.2,1)}
+#lb p{margin:0;color:#f7ead6}
+#lb button{position:absolute;width:48px;height:48px;border-radius:50%;border:0;background:rgba(255,255,255,.16);color:#fff;font-size:26px;cursor:pointer}
+#lbx{top:18px;right:18px}#lbp{left:14px;top:50%}#lbn{right:14px;top:50%}
+@keyframes fade{from{opacity:0}}@keyframes zoom{from{opacity:0;transform:scale(.9)}}
+.dish .im img{transform:scale(var(--z,1))}
+.dish:hover .im img{transform:scale(calc(var(--z,1)*1.08))}
+.mc{display:grid;grid-template-columns:1.6fr 1fr;gap:22px;align-items:start}
+.mc button{padding:0;background:var(--card);border:1px solid var(--bd);border-radius:24px;overflow:hidden;cursor:zoom-in;text-align:left;color:var(--tx);font:inherit;transition:transform .35s,box-shadow .35s}
+.mc button:hover{transform:translateY(-6px);box-shadow:0 22px 40px rgba(58,25,15,.16)}
+.mc img{width:100%;display:block}.mc span{display:block;padding:14px 18px;font-weight:700}
+@media(max-width:820px){.mc{grid-template-columns:1fr}}
+.cg{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;margin-bottom:30px}
+.cc{background:var(--card);border:1px solid var(--bd);border-radius:24px;padding:28px;display:flex;flex-direction:column;align-items:flex-start;transition:transform .3s}
+.cc:hover{transform:translateY(-6px)}.cc .ic{font-size:34px}.cc h3{font-size:24px;margin:6px 0}.cc p{margin:0 0 16px;color:var(--mu)}.cc .btn{margin-top:auto}
+form{display:grid;grid-template-columns:1fr 1fr;gap:14px;background:var(--card);border:1px solid var(--bd);border-radius:26px;padding:28px}
+form h3{grid-column:1/-1;font-size:26px}
+form label{display:flex;flex-direction:column;gap:6px;font-weight:500;font-size:.9em}
+form input,form textarea{font:inherit;padding:12px 14px;border-radius:12px;border:1px solid var(--bd);background:var(--bg);color:var(--tx)}
+form .full{grid-column:1/-1;justify-content:center}
+@media(max-width:700px){form{grid-template-columns:1fr}}
+.top a{color:inherit}
+.mb{display:none;width:44px;height:44px;border:1px solid var(--bd);border-radius:12px;background:var(--card);cursor:pointer;padding:0;flex-direction:column;align-items:center;justify-content:center;gap:5px}
+.mb span{width:20px;height:2px;background:var(--tx);transition:.3s}
+.mb[aria-expanded=true] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.mb[aria-expanded=true] span:nth-child(2){opacity:0}
+.mb[aria-expanded=true] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.dock{display:none;position:fixed;left:0;right:0;bottom:0;z-index:45;gap:8px;padding:10px 5vw calc(10px + env(safe-area-inset-bottom,0px));background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(12px);border-top:1px solid var(--bd)}
+.dock a{flex:1;text-align:center;padding:12px 6px;border-radius:999px;font-weight:700;background:var(--tint);border:1px solid var(--bd)}
+.dock a:first-child{background:var(--pr);border-color:var(--pr);color:#fff}
+@media(max-width:820px){
+header .w{position:relative;gap:10px}
+header .btn{margin-left:auto;padding:9px 16px;font-size:.88em}
+.mb{display:flex}
+nav{position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:var(--bg);padding:6px 5vw 16px;border-bottom:1px solid var(--bd);box-shadow:0 16px 30px rgba(58,25,15,.12);opacity:0;visibility:hidden;transform:translateY(-8px);transition:.3s}
+nav.open{opacity:1;visibility:visible;transform:none}
+nav a{padding:14px 0;border-bottom:1px solid var(--bd);font-size:1.05em}
+nav a::after{display:none}
+section{padding:56px 0}.hero{padding:26px 0 56px}
+.top{font-size:.76em;line-height:1.4}
+.cta .btn{flex:1 1 auto;justify-content:center}
+.tabs{flex-wrap:nowrap;overflow-x:auto;margin-inline:-5vw;padding:0 5vw 8px;scrollbar-width:none}.tabs button{flex:none;padding:11px 18px}
+.dock{display:flex}
+footer{padding-bottom:calc(96px + env(safe-area-inset-bottom,0px))}
+}
+@media(max-width:560px){.grid{grid-template-columns:1fr 1fr;gap:12px}.dish{padding:8px 8px 14px;border-radius:18px}.dish .im{border-radius:12px}.dish h3{font-size:17px;margin:10px 4px 2px}.dish p{font-size:.78em;margin:0 4px 6px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.dish .pr{margin:0 4px;font-size:.92em}.score .big{font-size:64px}.band{padding:44px 6vw}.glance>div{padding:20px}.hero h1{font-size:clamp(38px,12vw,60px)}}
+.dish .im{position:relative}.dish .im img.real{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:none!important}
+</style>
+</head>
+<body>
+<div class="top">Andhra &amp; Telugu kitchen at Nexus Mall, Kukatpally · <b>4.7 ★</b> on Google · <a href="tel:+919169693344"><b>Call +91 91696 93344</b></a></div>
+<header id="hd"><div class="w"><a href="#home"><img src="images/logo.png" alt="Krishnapatnam"></a>
+<nav><a href="#home">Home</a><a href="#menu">Menu</a><a href="#gallery">Gallery</a><a href="#reviews">Reviews</a><a href="#find">Find us</a><a href="#contact">Contact us</a></nav>
+<a class="btn" href="#contact">Book a table</a><button class="mb" id="mb" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button></div></header>
+
+<main id="home">
+<div class="hero"><div class="w">
+<div><span class="pill">Authentic Andhra · Telangana · Rayalaseema</span>
+<h1>Fire, spice and the <em>flavours</em> of Andhra</h1>
+<p>Bhatti-grilled meats, slow-cooked mutton and dum biryani, served in a room styled like an old Telugu courtyard.</p>
+<div class="cta"><a class="btn" href="#menu">Explore the menu</a><a class="btn o" href="#find">Get directions</a></div></div>
+<div class="stage" id="stage"><div class="ring"></div><div class="disc"></div>
+<div class="lyr main" data-m="14"><img class="ph arch" data-k="i1" alt="Krishnapatnam dining hall"></div><div class="lyr mini a" data-m="30"><img class="ph rnd" data-k="i5" alt="Mutton biryani with salan and raita"></div><div class="lyr mini b" data-m="-26"><img class="ph rnd" data-k="i2" alt="Grilled chicken on a banana leaf"></div>
+<div class="tag"><b>4.7</b><small>12,884 Google<br>reviews</small></div></div>
+</div></div>
+
+<section class="tint" style="padding:50px 0"><div class="w"><div class="glance rv">
+<div><h3>What we serve</h3><p>Andhra and Telugu cuisine: biryani, pulao, Bhatti grills, seafood and desserts.</p></div>
+<div><h3>Where</h3><p>Nexus Mall, Kukatpally, Hyderabad, Telangana.</p></div>
+<div><h3>How to order</h3><p>Dine in, or order delivery through Swiggy.</p></div></div></div></section>
+
+<section id="menu"><div class="w"><h2 class="rv">Our menu</h2><p class="sub rv">Every dish serves one or two people. Prices in rupees.</p>
+<div class="feat"><figure class="rv"><img data-k="i2" alt="Chicken Seekulu"><figcaption><span>Starter</span><h3>Chicken Seekulu</h3><p>Chicken coated in fragrant spices and grilled to keep its rich flavour.</p><b>₹489</b></figcaption></figure><figure class="rv"><img data-k="i5" alt="Chicken Dum Biryani"><figcaption><span>Biryani</span><h3>Chicken Dum Biryani</h3><p>Basmati and chicken slow-cooked together, served with salan and raita.</p><b>₹469</b></figcaption></figure></div>
+<div class="tabs" id="tabs" role="tablist"></div><div class="grid" id="grid"></div></div></section>
+
+<section class="tint" id="menucard"><div class="w"><h2 class="rv">Our menu cards</h2><p class="sub rv">Tap a card to see it full size.</p>
+<div class="mc"><button type="button" class="rv" data-k="m1"><img data-k="m1" alt="Main course menu card"><span>Main course menu</span></button><button type="button" class="rv" data-k="m2"><img data-k="m2" alt="Bar menu card"><span>Bar menu</span></button></div></div></section>
+<section class="dk" id="gallery"><div class="w"><h2 class="rv">Photo gallery</h2><p class="sub rv">A look inside Krishnapatnam.</p><div class="gal" id="gal"><button type="button" class="rv" aria-label="The dining hall"><img data-k="i1" alt="The dining hall"><span>The dining hall</span></button><button type="button" class="rv" aria-label="Grilled chicken on a banana leaf"><img data-k="i2" alt="Grilled chicken on a banana leaf"><span>Grilled chicken on a banana leaf</span></button><button type="button" class="rv" aria-label="The entrance"><img data-k="i3" alt="The entrance"><span>The entrance</span></button><button type="button" class="rv" aria-label="Family dining"><img data-k="i4" alt="Family dining"><span>Family dining</span></button><button type="button" class="rv" aria-label="Biryani with salan and raita"><img data-k="i5" alt="Biryani with salan and raita"><span>Biryani with salan and raita</span></button></div></div>
+<div id="lb" hidden><button id="lbx" aria-label="Close">×</button><button id="lbp" aria-label="Previous">‹</button><button id="lbn" aria-label="Next">›</button><img id="lbi" alt=""><p id="lbc"></p></div></section>
+<section class="tint" id="reviews"><div class="w"><h2 class="rv">Loved by guests</h2><p class="sub rv">Real words from our Google reviews.</p>
+<div class="score rv"><div class="big">4.7</div><div><span class="stars" id="st" aria-label="4.7 out of 5">★★★★★<i>★★★★★</i></span><div style="color:var(--mu);margin:6px 0 10px">12,884 reviews on Google</div>
+<div class="chips"><span>Krishnapatnam Delight <b>83</b></span><span>Nalli gosht biryani <b>75</b></span><span>Keema biryani <b>48</b></span><span>Bhatti mamsam chicken <b>31</b></span></div></div></div>
+<div class="rg" id="rg"></div>
+<div class="cta"><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/place/Krishnapatnam/@17.4836857,78.3889884,17z/data=!3m1!4b1!4m6!3m5!1s0x3bcb919dbdb90367:0x85a879caf9e783c3!8m2!3d17.4836857!4d78.3889884!16s%2Fg%2F11ny22zspn">Read all reviews on Google</a><a class="btn o" target="_blank" rel="noopener" href="https://www.google.com/maps/place/Krishnapatnam/@17.4836857,78.3889884,17z/data=!3m1!4b1!4m6!3m5!1s0x3bcb919dbdb90367:0x85a879caf9e783c3!8m2!3d17.4836857!4d78.3889884!16s%2Fg%2F11ny22zspn">Write a review</a></div></div></section>
+
+<section id="find"><div class="w"><div class="find">
+<div class="map rv"><svg viewBox="0 0 600 340" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g stroke="#fff" stroke-width="16" fill="none"><path d="M-10 90L610 60"/><path d="M-10 250L610 270"/><path d="M150-10L190 350"/><path d="M430-10L400 350"/></g><g stroke="#f0a81c" stroke-width="5" fill="none"><path d="M-10 170L610 160"/><path d="M300-10L290 350"/></g><rect x="315" y="175" width="90" height="60" rx="8" fill="#ecd7b0"/><rect x="20" y="190" width="100" height="50" rx="8" fill="#ecd7b0"/><rect x="450" y="90" width="110" height="55" rx="8" fill="#ecd7b0"/></svg><div class="pin"><b></b></div></div>
+<div class="rv"><h2>Find us</h2><address>Krishnapatnam<br>Nexus Mall, Kukatpally,<br>Hyderabad, Telangana</address>
+<div class="cta"><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=17.4836857,78.3889884">Get directions</a><a class="btn o" target="_blank" rel="noopener" href="https://www.google.com/maps/place/Krishnapatnam/@17.4836857,78.3889884,17z/data=!3m1!4b1!4m6!3m5!1s0x3bcb919dbdb90367:0x85a879caf9e783c3!8m2!3d17.4836857!4d78.3889884!16s%2Fg%2F11ny22zspn">Open in Google Maps</a></div></div></div></div></section>
+
+<section class="tint" id="contact"><div class="w"><h2 class="rv">Contact us</h2><p class="sub rv">Call us, message on WhatsApp, or send a table request below.</p>
+<div class="cg"><div class="cc rv"><div class="ic">📞</div><h3>Call us</h3><p>+91 91696 93344</p><a class="btn" href="tel:+919169693344">Call now</a></div>
+<div class="cc rv"><div class="ic">💬</div><h3>WhatsApp</h3><p>Message us for bookings and questions.</p><a class="btn" target="_blank" rel="noopener" href="https://wa.me/919169693344">Chat on WhatsApp</a></div>
+<div class="cc rv"><div class="ic">📍</div><h3>Visit us</h3><p>Nexus Mall, Kukatpally, Hyderabad, Telangana</p><a class="btn o" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=17.4836857,78.3889884">Get directions</a></div></div>
+<form id="cf" class="rv"><h3>Request a table</h3>
+<label>Your name<input name="n" required autocomplete="name"></label><label>Phone number<input name="p" type="tel" autocomplete="tel"></label>
+<label>Date<input name="d" type="date"></label><label>Guests<input name="g" type="number" min="1" max="30" value="2"></label>
+<label class="full">Message<textarea name="m" rows="3" placeholder="Occasion, seating preference, spice level…"></textarea></label>
+<button class="btn full" type="submit">Send on WhatsApp</button></form></div></section>
+<section style="padding-top:0"><div class="w"><div class="band rv"><h2>Hungry yet?</h2><p>Weekends fill up fast. Book ahead or come early for the best seats.</p><a class="btn" href="tel:+919169693344">Call to reserve</a></div></div></section>
+</main>
+<footer><img src="images/logo.png" alt=""><div>Krishnapatnam · Nexus Mall, Kukatpally, Hyderabad · +91 91696 93344</div></footer>
+<div class="dock"><a href="tel:+919169693344">Call</a><a target="_blank" rel="noopener" href="https://wa.me/919169693344">WhatsApp</a><a target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=17.4836857,78.3889884">Directions</a></div>
+
+<script>
+const $=s=>document.querySelector(s);const IMG={i1:'images/hall.jpg',i2:'images/chicken.jpg',i3:'images/entrance.jpg',i4:'images/dining.jpg',i5:'images/biryani.jpg',m1:'images/menu-card-main-course.jpg',m2:'images/menu-card-bar.jpg'};document.querySelectorAll('img[data-k]').forEach(i=>i.src=IMG[i.dataset.k]);
+function art(t,c1,c2,seed){let s=seed*7919+1;const r=()=>(s=s*16807%2147483647)/2147483647,P=(a,b)=>[100+(r()-.5)*a,100+(r()-.5)*b];
+let o=`<svg viewBox="0 0 200 200" aria-hidden="true"><ellipse cx="100" cy="104" rx="96" ry="88" fill="#4c8a3f" transform="rotate(-12 100 100)"/><circle cx="100" cy="100" r="76" fill="#fffaf0" stroke="#ead9b4" stroke-width="3"/><circle cx="100" cy="100" r="66" fill="none" stroke="#f0e2c4" stroke-width="2"/>`;
+const steam=y=>[70,100,130].map(x=>`<path class="st" d="M${x} ${y}q-6-8 0-16t0-16" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" opacity=".7"/>`).join('');
+if(t=='rice'){o+=`<ellipse cx="100" cy="106" rx="54" ry="42" fill="${c1}"/>`;
+for(let i=0;i<50;i++){const a=r()*6.28,d=Math.sqrt(r())*46,x=100+Math.cos(a)*d*1.1,y=106+Math.sin(a)*d*.8;o+=`<ellipse cx="${x}" cy="${y}" rx="3.4" ry="1.4" fill="#fff" opacity=".55" transform="rotate(${r()*180} ${x} ${y})"/>`}
+for(let i=0;i<5;i++){const[x,y]=P(60,34);o+=`<circle cx="${x}" cy="${y-4}" r="10" fill="${c2}"/><circle cx="${x-3}" cy="${y-7}" r="3" fill="#fff" opacity=".25"/>`}
+for(let i=0;i<5;i++){const[x,y]=P(50,30);o+=`<ellipse cx="${x}" cy="${y-8}" rx="5" ry="2.6" fill="#2f7a2f" transform="rotate(${r()*180} ${x} ${y})"/>`}
+o+=`<path d="M150 140a16 16 0 0 0 20-8l-20-8z" fill="#f4d34a"/>`+steam(60)}
+else if(t=='pieces'){for(let i=0;i<8;i++){const[x,y]=P(84,66);o+=`<g transform="rotate(${r()*180} ${x} ${y})"><rect x="${x-14}" y="${y-9}" width="28" height="18" rx="9" fill="${c1}"/><rect x="${x-9}" y="${y-6}" width="14" height="5" rx="2.5" fill="#fff" opacity=".2"/></g>`}
+for(let i=0;i<4;i++){const[x,y]=P(90,70);o+=`<ellipse cx="${x}" cy="${y}" rx="9" ry="2.6" fill="${c2}" transform="rotate(${r()*180} ${x} ${y})"/>`}
+for(let i=0;i<2;i++){const[x,y]=P(60,50);o+=`<circle cx="${x}" cy="${y}" r="12" fill="none" stroke="#d98ab0" stroke-width="2" opacity=".8"/>`}o+=steam(58)}
+else if(t=='bowl'||t=='balls'){o+=`<circle cx="100" cy="102" r="56" fill="#b87333"/><circle cx="100" cy="102" r="50" fill="${c1}"/><path d="M62 96q20-14 38 0t38 0" stroke="#fff" stroke-width="3" fill="none" opacity=".35"/>`;
+if(t=='balls'){for(const[x,y]of[[84,98],[114,96],[99,120]])o+=`<circle cx="${x}" cy="${y}" r="17" fill="${c2}"/><circle cx="${x-5}" cy="${y-6}" r="5" fill="#fff" opacity=".2"/>`}
+else for(let i=0;i<4;i++){const[x,y]=P(56,50);o+=`<circle cx="${x}" cy="${y+2}" r="8" fill="${c2}"/>`}
+for(let i=0;i<6;i++){const[x,y]=P(70,60);o+=`<circle cx="${x}" cy="${y}" r="2.4" fill="#2f7a2f"/>`}o+=steam(44)}
+else if(t=='sweet'){o+=`<rect x="56" y="70" width="88" height="64" rx="14" fill="${c1}"/><rect x="56" y="70" width="88" height="24" rx="12" fill="${c2}"/><circle cx="100" cy="68" r="9" fill="#c0281c"/><circle cx="97" cy="65" r="2.5" fill="#fff" opacity=".6"/>`;
+for(let i=0;i<10;i++){const[x,y]=P(70,40);o+=`<circle cx="${x}" cy="${y+22}" r="2" fill="#f0a81c"/>`}}
+else if(t=='bread'){for(const[x,y,a]of[[92,92,-18],[110,112,14]])o+=`<g transform="rotate(${a} ${x} ${y})"><ellipse cx="${x}" cy="${y}" rx="54" ry="34" fill="${c1}"/>`+Array.from({length:9},()=>`<circle cx="${x+(r()-.5)*70}" cy="${y+(r()-.5)*38}" r="${2+r()*3}" fill="#b87333" opacity=".6"/>`).join('')+`</g>`;
+o+=`<circle cx="88" cy="88" r="3" fill="#2f7a2f"/>`}
+else{o+=`<ellipse cx="96" cy="100" rx="52" ry="26" fill="${c1}"/><path d="M144 100l26-22v44z" fill="${c1}"/><circle cx="64" cy="94" r="4" fill="#2b1810"/><path d="M80 80v40M98 78v44M116 80v40" stroke="#6b3a14" stroke-width="3" opacity=".5"/><circle cx="150" cy="140" r="12" fill="#f4d34a"/>`+steam(62)}
+return o+'</svg>'}
+let _n=0;
+function art(t,c1,c2,seed){const id='g'+(++_n);let s=seed*7919+1;const r=()=>(s=s*16807%2147483647)/2147483647,P=(a,b,x=100,y=100)=>[x+(r()-.5)*a,y+(r()-.5)*b],F=(n,f)=>Array.from({length:n},f).join('');
+const bl=(x,y,R,f)=>{let p='';const a=r()*6.28;for(let i=0;i<8;i++){const q=a+i*.785,k=R*(.75+r()*.35);p+=(i?'L':'M')+(x+Math.cos(q)*k).toFixed(1)+' '+(y+Math.sin(q)*k*.8).toFixed(1)}return `<path d="${p}Z" fill="${f}" stroke="${f}" stroke-width="5" stroke-linejoin="round"/><path d="M${x-R*.5} ${y-R*.25}q${R*.4} ${-R*.4} ${R} 0" stroke="#fff" stroke-opacity=".3" stroke-width="2.4" fill="none" stroke-linecap="round"/>`};
+const lf=(x,y)=>`<ellipse cx="${x}" cy="${y}" rx="4.2" ry="2" fill="#2f8a3a" transform="rotate(${r()*180} ${x} ${y})"/>`;
+const lem=(x,y)=>`<path d="M${x} ${y}a14 14 0 0 0 28 0z" fill="#f4d34a" stroke="#fff3a8" stroke-width="2"/><path d="M${x+5} ${y+2}a9 9 0 0 0 18 0z" fill="#f8e57a"/>`;
+const on=(cx,cy)=>F(14,()=>{const[x,y]=P(30,16,cx,cy);return `<path d="M${x} ${y}q6-8 12 0" stroke="#e7c0d4" stroke-width="2" fill="none"/>`});
+const st=y=>[78,100,122].map(x=>`<path class="st" d="M${x} ${y}q-6-8 0-16t0-16" stroke="#9c8068" stroke-width="3" fill="none" stroke-linecap="round" opacity=".6"/>`).join('');
+const sh=`fill="url(#${id}s)"`;
+let o=`<svg viewBox="0 0 200 200" aria-hidden="true"><defs><radialGradient id="${id}s"><stop offset="0" stop-color="#fff" stop-opacity=".38"/><stop offset=".55" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".38"/></radialGradient><linearGradient id="${id}l" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7cb55b"/><stop offset="1" stop-color="#2e6b2a"/></linearGradient><filter id="${id}b"><feGaussianBlur stdDeviation="4"/></filter></defs><ellipse cx="104" cy="112" rx="84" ry="70" fill="#000" opacity=".22" filter="url(#${id}b)"/><g transform="rotate(-14 100 100)"><ellipse cx="100" cy="100" rx="97" ry="86" fill="url(#${id}l)"/>${F(9,(_,i)=>`<path d="M100 100L${12+i*22} ${i%2?14:186}" stroke="#2a5f27" stroke-opacity=".35" stroke-width="1.4"/>`)}<path d="M5 100H195" stroke="#2a5f27" stroke-opacity=".5" stroke-width="2.4"/></g><circle cx="100" cy="100" r="74" fill="#b8643a"/><circle cx="100" cy="100" r="68" fill="#fffaf0"/><circle cx="100" cy="100" r="68" ${sh} opacity=".5"/>`;
+if(t=='rice'){o+=`<ellipse cx="100" cy="110" rx="56" ry="42" fill="${c1}"/><path d="M104 72Q62 108 78 148Q106 152 132 142Q98 112 104 72Z" fill="#fffbe9"/>`+F(60,()=>{const a=r()*6.28,d=Math.sqrt(r())*50,x=100+Math.cos(a)*d*1.1,y=110+Math.sin(a)*d*.8;return `<ellipse cx="${x}" cy="${y}" rx="3.6" ry="1.4" fill="${r()<.5?'#fff':'#f3c64a'}" opacity=".75" transform="rotate(${r()*180} ${x} ${y})"/>`})+`<ellipse cx="100" cy="110" rx="56" ry="42" ${sh}/>`+F(5,()=>{const[x,y]=P(50,24,112,92);return bl(x,y,11,c2)})+F(7,()=>{const[x,y]=P(70,40,100,92);return `<path d="M${x} ${y}q5-6 10 0" stroke="#e0a82a" stroke-width="2" fill="none"/>`})+F(8,()=>{const[x,y]=P(70,40,100,95);return lf(x,y)})+`<circle cx="28" cy="150" r="15" fill="#b8643a"/><circle cx="28" cy="150" r="11" fill="#9c9a3c"/><circle cx="52" cy="170" r="14" fill="#b8643a"/><circle cx="52" cy="170" r="10" fill="#fffdf3"/>`+st(72)}
+else if(t=='pieces'){o+=F(8,()=>{const[x,y]=P(78,58,100,92);return bl(x,y,13,c1)+F(3,()=>{const[a,b]=P(18,12,x,y);return `<circle cx="${a}" cy="${b}" r="1.8" fill="#1d0b05" opacity=".7"/>`})})+F(12,()=>{const[x,y]=P(84,60,100,92);return `<circle cx="${x}" cy="${y}" r="1.3" fill="${c2}"/>`})+on(138,148)+lem(56,138)+st(60)}
+else if(t=='bowl'||t=='balls'){o+=`<circle cx="100" cy="104" r="62" fill="#c27a3a"/><circle cx="100" cy="104" r="62" ${sh}/><circle cx="100" cy="104" r="53" fill="${c1}"/><circle cx="100" cy="104" r="53" ${sh}/>`+F(3,()=>{const[x,y]=P(50,40,100,104);return `<ellipse cx="${x}" cy="${y}" rx="14" ry="3.5" fill="#fff" opacity=".22"/>`});
+if(t=='balls')o+=[[82,100],[116,98],[99,124]].map(([x,y])=>bl(x,y,16,c2)+F(4,()=>{const[a,b]=P(18,14,x,y);return `<circle cx="${a}" cy="${b}" r="1.4" fill="#3a2418" opacity=".5"/>`})).join('');
+else o+=F(4,()=>{const[x,y]=P(48,36,100,106);return bl(x,y,9,c2)});
+o+=F(9,()=>{const[x,y]=P(60,50,100,100);return lf(x,y)})+st(40)}
+else if(t=='sweet'){o+=`<ellipse cx="100" cy="132" rx="60" ry="16" fill="#e9d5ae"/><path d="M52 90h96l-8 40a44 12 0 0 1-80 0z" fill="${c1}"/><ellipse cx="100" cy="90" rx="48" ry="14" fill="${c2}"/><ellipse cx="100" cy="90" rx="48" ry="14" ${sh}/>`+F(10,()=>{const[x,y]=P(64,14,100,90);return `<ellipse cx="${x}" cy="${y}" rx="4" ry="1.6" fill="#f7e8c4" transform="rotate(${r()*90-45} ${x} ${y})"/>`})+`<circle cx="100" cy="82" r="7" fill="#c0281c"/><circle cx="98" cy="80" r="2" fill="#fff" opacity=".6"/>`+F(8,()=>{const[x,y]=P(70,22,100,112);return `<circle cx="${x}" cy="${y}" r="1.8" fill="#f0a81c"/>`})}
+else if(t=='bread'){o+=[[92,90,-18],[112,112,14]].map(([x,y,a])=>`<g transform="rotate(${a} ${x} ${y})"><ellipse cx="${x}" cy="${y}" rx="54" ry="34" fill="${c1}"/><ellipse cx="${x}" cy="${y}" rx="54" ry="34" ${sh}/>`+F(10,()=>{const[p,q]=P(80,40,x,y);return `<circle cx="${p}" cy="${q}" r="${2+r()*3}" fill="#9a5a22" opacity=".6"/>`})+F(7,()=>{const[p,q]=P(70,34,x,y);return `<circle cx="${p}" cy="${q}" r="1.6" fill="#3f8a3a"/>`})+`</g>`).join('')+`<rect x="96" y="96" width="14" height="10" rx="2" fill="#f7dc6a"/>`}
+else{o+=`<ellipse cx="94" cy="100" rx="54" ry="28" fill="${c1}"/><path d="M142 100l28-24v48z" fill="${c1}"/><ellipse cx="94" cy="100" rx="54" ry="28" ${sh}/><path d="M70 78l6 44M88 74l6 52M106 76l6 48M124 82l4 36" stroke="#5b2a0c" stroke-width="3" opacity=".45"/><circle cx="58" cy="94" r="4" fill="#2b1810"/>`+F(6,()=>{const[x,y]=P(70,20,94,100);return `<circle cx="${x}" cy="${y}" r="1.6" fill="#c0281c"/>`})+lem(40,128)+on(130,148)+st(66)}
+return o+'</svg>'}
+
+// [name,cat,type,c1,c2,desc,price]
+const D=[['Singaraya Wings','Starters','pieces','#b4481c','#c0281c','Crispy wings with dried red chilli and curry leaves.',489],['Chicken Seekulu','Starters','pieces','#8a3a1c','#2f7a2f','Spiced chicken grilled on skewers.',489,'i2'],['Konaseema Kodi Vepudu','Starters','pieces','#6b2e14','#2f7a2f','Dry Andhra-style chicken fry.',489],['Bhatti Grilled Fish','Starters','fish','#d79a55','','Boneless fish grilled over a bhatti.',589],['Royyala Vepudu','Starters','pieces','#e0703a','#b8321b','Prawns stir-fried with Andhra spices.',589],
+['Chicken Dum Biryani','Biryani & Pulao','rice','#e8b84a','#7a3b1a','Basmati and chicken slow-cooked together.',469,'i5'],['Kheema Biryani','Biryani & Pulao','rice','#d9a441','#5b2c14','Rice layered with spiced minced mutton.',589],['Prawn Biryani','Biryani & Pulao','rice','#e8b84a','#e0703a','Coastal-style biryani with succulent prawns.',589],['Gadwal Kodi Pulao','Biryani & Pulao','rice','#f0d58a','#8a4a22','Boneless chicken pulao with fried onions.',489],
+['Armmor Mutton Curry','Curries','bowl','#a63a14','#5b2c14','Slow-cooked mutton in a fiery Telangana curry.',569],['Butter Chicken','Curries','bowl','#e0742a','#8a3a1c','Chicken in a creamy tomato and butter gravy.',489],['Kalla Koora Shorba','Curries','bowl','#8a4a22','#5b2c14','A hearty mutton soup, simmered for hours.',269],['Tomato Pappu','Curries','bowl','#e8b02a','#c0281c','Creamy lentils cooked with ripe tomatoes.',339],
+['Garlic Naan','Breads & Rice','bread','#f0d9a8','','Tandoor-baked naan with fresh garlic.',99],['Ragi Sangati','Breads & Rice','balls','#c2681f','#6b4a35','Rayalaseema ragi and rice dumplings.',349],
+['Krishnapatnam Delight','Desserts','sweet','#f6c36b','#e9923a','Our silky, seasonal signature dessert.',249],['Junnu','Desserts','sweet','#f7e3a3','#e8c868','Traditional Telugu milk pudding.',195],['Rabdi','Desserts','bowl','#f6e3b0','#d9a441','Thick, creamy milk with cardamom and nuts.',195]];
+const PH={'Starters':['i2','45% 50%','40% 60%',1.15],'Biryani & Pulao':['i5','70% 50%','60% 50%',1],'Curries':['i5','10% 50%','14% 52%',2.4],'Breads & Rice':['i5','70% 50%','65% 55%',1.8],'Desserts':['i5','60% 100%','70% 95%',2.2]};
+const slug=n=>n.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const cats=['All',...new Set(D.map(d=>d[1]))];
+
+function show(c){[...$('#tabs').children].forEach(b=>b.setAttribute('aria-selected',b.textContent==c));
+ $('#grid').innerHTML=D.map((d,i)=>[d,i]).filter(([d])=>c=='All'||d[1]==c).map(([d,i],k)=>`<article class="dish" style="--i:${k}"><div class="im">${(p=>`<img src="${IMG[p[0]]}" alt="${d[0]}" loading="lazy" style="object-position:${p[1]};transform-origin:${p[2]};--z:${p[3]}">`)(PH[d[1]])+`<img class="real" src="images/menu/${slug(d[0])}.jpg" alt="${d[0]}" loading="lazy" onerror="this.remove()">`}</div><h3>${d[0]}</h3><p>${d[5]}</p><div class="pr">₹${d[6]}</div></article>`).join('')}
+cats.forEach(c=>{const b=document.createElement('button');b.textContent=c;b.setAttribute('role','tab');b.onclick=()=>show(c);$('#tabs').appendChild(b)});show('All');
+const R=[['Dharani','Wow, absolutely delicious. The mutton pulav and chicken fry biryani were excellent, and dine-in offers made it good value.'],['Ronanki','Authentic Andhra cuisine with bold, spicy flavours. The non-veg dishes, biryani and seafood stand out.'],['Pandav','Everything was fresh and comforting, and our server suggested a spice level to suit us.'],['Saikumar','Great Andhra and Telugu flavours. Lovely for families, with polite, helpful staff.'],['Sanjay','The dim lighting and seating make you feel the vibe the moment you walk in.'],['Sumanth','Delicious food, a lovely ambience and warm hospitality. Worth visiting again.']];
+$('#rg').innerHTML=R.map(r=>`<div class="rc rv"><span class="av">${r[0][0]}</span><div><b>${r[0]}</b> <span class="s">★★★★★</span></div><p>${r[1]}</p></div>`).join('');
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.rv').forEach((x,i)=>{x.style.transitionDelay=(i%3)*90+'ms';io.observe(x)});
+new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('go');o.disconnect()}}),{threshold:.6}).observe($('#st'));
+addEventListener('scroll',()=>$('#hd').classList.toggle('s',scrollY>10),{passive:true});
+$('.hero').addEventListener('pointermove',e=>{const r=$('#stage').getBoundingClientRect(),x=(e.clientX-r.left-r.width/2)/r.width,y=(e.clientY-r.top-r.height/2)/r.height;
+ document.querySelectorAll('.lyr').forEach(l=>l.style.transform=`translate(${x*l.dataset.m}px,${y*l.dataset.m}px)`)});
+const gb=[...document.querySelectorAll('#gal button')],lb=$('#lb');let gi=0;
+function openLb(i){gi=(i+gb.length)%gb.length;const b=gb[gi];$('#lbi').src=IMG[b.querySelector('img').dataset.k];$('#lbc').textContent=b.querySelector('span').textContent;lb.hidden=false}
+gb.forEach((b,i)=>b.onclick=()=>openLb(i));
+$('#lbx').onclick=()=>{lb.hidden=true};$('#lbp').onclick=()=>openLb(gi-1);$('#lbn').onclick=()=>openLb(gi+1);
+lb.onclick=e=>{if(e.target==lb)lb.hidden=true};
+addEventListener('keydown',e=>{if(lb.hidden)return;if(e.key=='Escape')lb.hidden=true;if(e.key=='ArrowLeft')openLb(gi-1);if(e.key=='ArrowRight')openLb(gi+1)});
+const bd=$('.band');bd.style.backgroundImage=`linear-gradient(rgba(58,25,15,.8),rgba(58,25,15,.92)),url(${IMG.i3})`;bd.style.backgroundSize='cover';bd.style.backgroundPosition='center';
+function showImg(s,c){$('#lbi').src=s;$('#lbc').textContent=c;$('#lbp').hidden=$('#lbn').hidden=true;lb.hidden=false}
+const oL=openLb;openLb=function(i){$('#lbp').hidden=$('#lbn').hidden=false;oL(i)};
+document.querySelectorAll('.mc button').forEach(b=>b.onclick=()=>showImg(IMG[b.dataset.k],b.querySelector('span').textContent));
+$('#cf').onsubmit=e=>{e.preventDefault();const f=e.target,t=`Hello Krishnapatnam, I’d like to request a table.\nName: ${f.n.value}\nPhone: ${f.p.value||'-'}\nDate: ${f.d.value||'-'}\nGuests: ${f.g.value}\nNote: ${f.m.value||'-'}`;window.open('https://wa.me/919169693344?text='+encodeURIComponent(t),'_blank','noopener')};
+$('#mb').onclick=()=>{const o=$('nav').classList.toggle('open');$('#mb').setAttribute('aria-expanded',o)};
+document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>{$('nav').classList.remove('open');$('#mb').setAttribute('aria-expanded',false)}));
+</script>
+</body>
+</html>

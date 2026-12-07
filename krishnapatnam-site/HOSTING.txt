@@ -1,0 +1,19 @@
+How to put this site online for a client demo
+=============================================
+Unzip krishnapatnam-site.zip first so you have a folder with index.html and an images folder.
+
+Fastest (about 1 minute, free, no coding)
+1. Open app.netlify.com/drop (or vercel.com/drop, or cloudflare.com/drop).
+2. Drag the unzipped folder (or the .zip) onto the page.
+3. You get a live link straight away. Open it on your phone to check.
+4. Without an account the link is temporary (it can be deleted within about an hour). Click "Claim" / sign up for a free account to keep it.
+5. To update later, drop the new folder on the same site's page in your dashboard (Netlify).
+
+Permanent free option: GitHub Pages
+1. Create a free GitHub account and a new public repository.
+2. Upload all files (index.html and the images folder).
+3. Settings > Pages > deploy from the main branch, root folder. Your link will look like username.github.io/repo-name.
+
+Using the client's own domain
+Buy a domain (for example krishnapatnam.in), then in Netlify / Cloudflare / GitHub Pages use "Add custom domain" and follow the DNS steps they show.
+Tip for a demo: share the free link first and connect the real domain after the client approves.
